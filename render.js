@@ -261,8 +261,8 @@ function renderServices(d, lang) {
     if (journalList) {
         journalList.innerHTML = '';
         const journals = lang === 'zh' ? d.services.reviewer_journals.zh : d.services.reviewer_journals.en;
-        journals.forEach(j => {
-            journalList.innerHTML += `<li class="text-sm text-slate-600">${j}</li>`;
+        journals.forEach((j, i) => {
+            journalList.innerHTML += `<li class="text-sm text-slate-600">[${i + 1}] ${j}</li>`;
         });
     }
     const pcList = document.getElementById('pc-memberships');
