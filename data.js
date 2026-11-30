@@ -305,7 +305,9 @@ var SITE_DATA = {
         "Journal of Engineering Research (JER,JCR-Q1)",
         "Neurocomputing (JCR-Q1)",
         "Neural Networks (JCR-Q1)",
-        "SoftwareX (JCR-Q2)"
+        "Scientific Reports (JCR-Q1)",
+        "The Visual Computer (JCR-Q2)",
+        "SoftwareX (JCR-Q3)"
       ],
       "zh": [
         "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT，JCR-Q1，中科院一区，TOP)",
@@ -316,7 +318,9 @@ var SITE_DATA = {
         "Journal of Engineering Research (JER,JCR-Q1，中科院4区)",
         "Neurocomputing (JCR-Q1,二区，TOP)",
         "Neural Networks (JCR-Q1,二区，TOP)",
-        "SoftwareX (JCR-Q2,三区)"
+        "Scientific Reports (JCR-Q1，中科院三区)",
+        "The Visual Computer (JCR-Q2，中科院三区)",
+        "SoftwareX (JCR-Q3,中科院三区)"
       ]
     },
     "pc_memberships": {
